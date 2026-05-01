@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+python_training/
+artifacts/
+model.json
